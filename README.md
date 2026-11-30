@@ -206,6 +206,7 @@ The fl2va checkpoint and the Fashion LoRAs are only needed for the optional Fash
 - **Face only:** the new face keeps the head shape, hair and earrings of the person in the video, so it can look like a mix of the two people (in our tests about 70% of the likeness of Role Swap). Raise `face_denoise` on the *SWAP AREA* node for more likeness, lower it to keep more of the original expression. A hand in front of the face can move a little.
 - **Keep the original background:** the original person is removed too, so a shorter outfit shows the source scene where the old clothes were. If something of the old person shows at the edge, raise `grow` on the *KEEP BACKGROUND* node.
 - **New background:** the ground near the feet comes from your photo, so pick a photo whose floor and light match the pose (a beach for a person standing on sand). If the generated ground shows next to the legs, lower `new_bg_grow`; if a thin line of the old background shows around the character, raise it.
+- **Nodes and groups are pinned** so nothing moves by accident: right-click > **Unpin** to move a box.
 - If the first second looks wrong, try another seed before changing the prompt.
 - Running out of memory: lower the resolution, or keep the face refine on *Adaptive* and turn off the extras.
 - **10-second clips:** lower *megapixels* to 0.6-0.7. A 10 s run at 0.65 MP takes about 40 minutes on a 16 GB card without Sage attention.
@@ -286,6 +287,7 @@ No **Face only** a geração H3 e a segmentação SeC não rodam: o refinamento 
 - **Face only:** o rosto novo mantém o formato da cabeça, o cabelo e os brincos da pessoa do vídeo, então pode parecer uma mistura das duas pessoas (nos nossos testes, cerca de 70% da semelhança do Role Swap). Aumente `face_denoise` no nó *SWAP AREA* para mais semelhança, diminua para manter mais da expressão original. Uma mão na frente do rosto pode mudar um pouco de lugar.
 - **Manter o fundo original:** a pessoa original também sai, então numa roupa mais curta aparece o cenário do vídeo onde estava a roupa antiga. Se sobrar algo da pessoa antiga na borda, aumente `grow` no nó *KEEP BACKGROUND*.
 - **Fundo novo:** o chão perto dos pés vem da sua foto, então escolha uma foto com chão e luz que combinem com a pose (uma praia para alguém de pé na areia). Se o chão gerado aparecer ao lado das pernas, diminua `new_bg_grow`; se sobrar uma linha fina do fundo antigo em volta do personagem, aumente.
+- **Os nós e grupos vêm fixados** para nada sair do lugar sem querer: clique direito > **Unpin** para mover uma caixa.
 - Se o primeiro segundo sair estranho, troque a seed antes de mexer no prompt.
 - Se faltar memória, diminua a resolução ou deixe o refinamento em *Adaptive* e desligue os extras.
 - **Vídeos de 10 segundos:** baixe *megapixels* para 0,6-0,7. Uma geração de 10 s a 0,65 MP leva cerca de 40 minutos numa placa de 16 GB sem a Sage attention.
